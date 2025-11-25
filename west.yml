@@ -10,5 +10,5 @@ manifest:
     - name: wifi_cli
       path: wifi_cli
       repo-path: freertos_wifi_cli
-      revision: main
+      revision: test
       remote: murata-rtos
